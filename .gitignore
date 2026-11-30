@@ -1,0 +1,15 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# PyCharm IDE files
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Protect sensitive payroll CSV files from being committed to Git
+*.csv
+!sample_salary.csv
